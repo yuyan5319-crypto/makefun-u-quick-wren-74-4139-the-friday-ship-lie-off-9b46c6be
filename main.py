@@ -11,6 +11,20 @@ ENTRY = (
     # "Responsible adult" is the tell — nobody who was actually
     # responsible would need to say it out loud on a Friday.
     #
+    # The joke's mechanism is the split self. Friday me and Monday
+    # me are treated as two different people with different
+    # memories, so the promise to fix it is really a handoff to a
+    # colleague who does not exist yet and will never be briefed.
+    # "Definitely remembers" is the overcompensation: the more
+    # certain the claim, the clearer it is that nothing was written
+    # down, no ticket was filed, and Monday me will open the diff
+    # like a stranger reading someone else's code.
+    #
+    # It also lands because every developer has lived it: the
+    # deploy button gets pushed on the strength of a future self
+    # who is imagined to be wiser, better rested, and on the clock
+    # — three things Friday evening cannot verify.
+    #
     # Shape is load-bearing: exactly one sentence. The commas carry
     # the whole line — if any of them were a period, the entry would
     # become multiple sentences and fail the check. There is no other
